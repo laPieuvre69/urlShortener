@@ -1,0 +1,3 @@
+/app/src/test/java/com/example/urlshortener/adapters/inbound/rest/UrlControllerIntegrationTest.java
+/app/src/test/java/com/example/urlshortener/application/UrlServiceTest.java
+/app/src/test/java/com/example/urlshortener/domain/service/ShortCodeGeneratorTest.java

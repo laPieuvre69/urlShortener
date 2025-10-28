@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: com.example.urlshortener.adapters.inbound.rest.UrlControllerTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 1.288 s <<< FAILURE! -- in com.example.urlshortener.adapters.inbound.rest.UrlControllerTest
+com.example.urlshortener.adapters.inbound.rest.UrlControllerTest.should_create_short_url_successfully -- Time elapsed: 1.187 s <<< ERROR!
+java.lang.IllegalStateException: No current ServletRequestAttributes
+	at org.springframework.util.Assert.state(Assert.java:76)
+	at org.springframework.web.servlet.support.ServletUriComponentsBuilder.getCurrentRequest(ServletUriComponentsBuilder.java:179)
+	at org.springframework.web.servlet.support.ServletUriComponentsBuilder.fromCurrentContextPath(ServletUriComponentsBuilder.java:147)
+	at com.example.urlshortener.adapters.inbound.rest.UrlController.create(UrlController.java:24)
+	at com.example.urlshortener.adapters.inbound.rest.UrlControllerTest.should_create_short_url_successfully(UrlControllerTest.java:39)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+

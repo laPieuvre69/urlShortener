@@ -1,0 +1,9 @@
+/app/src/main/java/com/example/urlshortener/UrlShortenerApplication.java
+/app/src/main/java/com/example/urlshortener/adapters/inbound/rest/RedirectController.java
+/app/src/main/java/com/example/urlshortener/adapters/inbound/rest/UrlController.java
+/app/src/main/java/com/example/urlshortener/adapters/outbound/persistence/JpaUrlRepository.java
+/app/src/main/java/com/example/urlshortener/adapters/outbound/persistence/SpringUrlRepo.java
+/app/src/main/java/com/example/urlshortener/application/UrlService.java
+/app/src/main/java/com/example/urlshortener/config/CorsConfig.java
+/app/src/main/java/com/example/urlshortener/domain/model/UrlMapping.java
+/app/src/main/java/com/example/urlshortener/domain/service/ShortCodeGenerator.java

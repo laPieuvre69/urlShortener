@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    container_name: url-shortener-backend
+    ports:
+      - "8080:8080"
+    networks:
+      - shortnet
+
+  frontend:
+    build: ./frontend
+    container_name: url-shortener-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - shortnet
+
+networks:
+  shortnet:
+    driver: bridge
